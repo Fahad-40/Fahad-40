@@ -13,7 +13,7 @@
 
 ### 🧑‍💻 About Me
 - 🎓 CS Student (5th Semester) — self-taught developer
-- 💻 Frontend: HTML, CSS, JavaScript, Tailwind CSS
+- 💻 Frontend: HTML, CSS, JavaScript, Tailwind CSS , React
 - ⚙️ Backend: Node.js, Express.js, MongoDB, Mongoose, JWT Auth, REST APIs
 - 🧪 API Testing: Postman (Collections, Auth flows, Automated tests)
 - 🚀 Currently building: **Blog API** — a full backend with auth, authorization & protected routes
