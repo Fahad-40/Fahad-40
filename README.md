@@ -17,7 +17,7 @@
 - ⚙️ Backend: Node.js, Express.js, MongoDB, Mongoose, JWT Auth, REST APIs
 - 🧪 API Testing: Postman (Collections, Auth flows, Automated tests)
 - 🚀 Currently building: **Blog API** — a full backend with auth, authorization & protected routes
-- 🎯 Goal: Become a confident **MERN Stack Developer** and land my first freelance clients
+
 
 ### 🛠 Tech Stack
 
